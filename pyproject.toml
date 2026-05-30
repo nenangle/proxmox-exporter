@@ -9,6 +9,14 @@ dependencies = [
     "prometheus-client>=0.25.0",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.14.1",
+    "pyyaml>=6.0.3",
     "requests>=2.34.2",
     "uvicorn>=0.48.0",
 ]
+
+[project.scripts]
+proxmox-exporter = "proxmox_exporter.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12"]
+build-backend = "uv_build"
